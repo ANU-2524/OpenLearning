@@ -1,61 +1,108 @@
-# OpenLearning AI 🚀
+# OpenLearning AI
 
-> Democratizing education by transforming any topic or paid course into a structured, free, and interactive learning curriculum.
+> **Learn anything. Follow a structured path. Without expensive courses.**
 
-![OpenLearning OS](https://img.shields.io/badge/Status-Active-brightgreen)
+OpenLearning AI is an intelligent learning platform that transforms any topic or paid course into a structured, interactive curriculum powered by high-quality free resources and AI.
+
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 
 ## Overview
-**OpenLearning AI** bridges the gap between unstructured free content and expensive paid courses. It acts as an **Intelligent Aggregation Layer**: you give it a topic or a link to an expensive bootcamp, and the AI engine generates a complete, structured syllabus. It automatically maps the best free YouTube videos to each module, attaches a context-aware AI tutor, and generates quizzes to verify your comprehension.
 
-## ✨ Key Features
+The internet is full of learning resources, but finding the right content and turning it into a structured learning journey is still a challenge.
 
-- 🚀 **Instant Curriculum Generation**: Enter any topic to generate a personalized, structured learning roadmap.
-- 🔗 **Course Extractor**: Paste a link to an expensive paid course. The AI scrapes the syllabus and recreates it using free video equivalents.
-- 🧠 **Context-Aware Neural Tutor**: An AI assistant that knows exactly what video you are watching. It answers questions strictly based on the video's transcript, eliminating hallucinations.
-- 🎙️ **Real-Time Voice Mentorship**: Click a microphone to have a hands-free, real-time spoken conversation with the AI tutor (powered by Gemini Live).
-- 📝 **Automated Verification Quizzes**: Instantly generate 5-question quizzes to test your knowledge before moving forward.
-- 📅 **Study Schedule Builder**: Automatically distribute your roadmap across a personalized weekly calendar.
+OpenLearning AI bridges this gap through an **Intelligent Aggregation Layer**. Give it a topic or a link to a paid bootcamp, and it generates a structured syllabus, maps relevant free YouTube videos to each module, and creates an interactive learning environment around them.
 
-## 🛠️ Tech Stack
+From understanding concepts with a context-aware AI tutor to testing knowledge through quizzes and planning study sessions, OpenLearning AI brings the entire learning journey together in one place.
 
-- **Frontend**: React 18, Vite, TypeScript, TailwindCSS, Framer Motion, Spline.
-- **Node Backend (Interactive & Auth)**: Node.js, Express, WebSockets (for Voice Tutor proxy), Supabase.
-- **Python Engine (AI Orchestration)**: Python, FastAPI, Crawl4AI (web scraping), Gemini 2.5 Flash, Pydantic.
-- **Database**: Supabase (PostgreSQL + Auth).
+## Key Features
 
-## 🚀 Getting Started
+- **AI-Powered Curriculum Generation**  
+  Turn any topic into a structured, personalized learning roadmap with clear modules and learning objectives.
+
+- **Paid Course to Free Learning**  
+  Extract the syllabus from a paid course and recreate its learning structure using relevant free video resources.
+
+- **Context-Aware AI Tutor**  
+  Ask questions while watching a video. The tutor uses its transcript as context to provide relevant, grounded explanations.
+
+- **Real-Time Voice Mentorship**  
+  Interact with the AI tutor through natural, hands-free voice conversations powered by Gemini Live.
+
+- **Automated Knowledge Assessment**  
+  Generate quizzes for each learning module to evaluate understanding before moving forward.
+
+- **Personalized Study Scheduling**  
+  Convert your learning roadmap into a weekly study schedule based on your availability.
+
+## Technology Stack
+
+| Layer | Technologies |
+|---|---|
+| Frontend | React 18, Vite, TypeScript, TailwindCSS, Framer Motion, Spline |
+| Node.js Backend | Node.js, Express, WebSockets, Supabase |
+| AI Engine | Python, FastAPI, Crawl4AI, Gemini 2.5 Flash, Pydantic |
+| Database & Authentication | Supabase, PostgreSQL, Supabase Auth |
+
+## Getting Started
 
 ### Prerequisites
-- Node.js (v18+)
-- Python (3.10+)
-- Supabase Account
-- Google Gemini API Key
+
+Make sure you have the following installed:
+
+- Node.js v18 or later
+- Python 3.10 or later
+- A Supabase account
+- A Google Gemini API key
 
 ### 1. Frontend Setup
+
+Navigate to the frontend directory and install dependencies:
+
 ```bash
 cd frontend
 npm install
 npm run dev
 ```
 
-### 2. Node Backend Setup
+### 2. Node.js Backend Setup
+
+Open a new terminal and navigate to the backend directory:
+
 ```bash
 cd backend
 npm install
 node server.js
 ```
-*(Ensure `.env` is configured with your Supabase and Gemini keys).*
 
-### 3. Python Engine Setup
+### 3. Python AI Engine Setup
+
+Open another terminal and navigate to the Python engine directory:
+
 ```bash
 cd engine
 pip install -r requirements.txt
 python main.py
 ```
 
-## 📚 Documentation
-For a deep dive into the architecture, product vision, and technical workflows, please see the [PROJECT_DOCUMENTATION.md](./memory-bank/final_docs/PROJECT_DOCUMENTATION.md).
+### Environment Configuration
 
-## 🤝 Contributing
-Built for the AWS AI for Bharat Hackathon by Team Aarambh. Pull requests and community contributions are welcome!
+Configure the required environment variables in the appropriate `.env` files before starting the services.
+
+You will need credentials for Supabase and Google Gemini. Never commit API keys, database credentials, or other secrets to version control.
+
+## Project Documentation
+
+For a deeper understanding of the system architecture, product vision, AI workflows, and technical implementation, refer to:
+
+[PROJECT_DOCUMENTATION.md](./memory-bank/final_docs/PROJECT_DOCUMENTATION.md)
+
+## Contributing
+
+OpenLearning AI was built by **Team Aarambh** for the **AWS AI for Bharat Hackathon**.
+
+Contributions, ideas, and improvements are welcome. Feel free to explore the project, report issues, or submit pull requests.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
