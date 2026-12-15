@@ -119,9 +119,13 @@ async function generateWithFallback(geminiModel, prompt, json = false, maxTokens
 
 // --- ROUTES ---
 
-// Health Check for UptimeRobot
-app.get('/health', (req, res) => {
-    res.status(200).json({ status: 'ok', service: 'backend', timestamp: new Date().toISOString() });
+// Health Check for UptimeRobot — also pings Supabase DB to keep it awake
+app.get('/health', async (req, res) => {
+    const { error, count } = await supabase.from('User').select('id', { count: 'exact', head: true });
+    if (error) {
+        return res.status(500).json({ status: 'error', service: 'backend', db: 'down', message: error.message });
+    }
+    res.status(200).json({ status: 'ok', service: 'backend', db: 'up', userCount: count, timestamp: new Date().toISOString() });
 });
 
 // 1. Email/Password Signup
